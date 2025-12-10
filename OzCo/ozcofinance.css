@@ -1,0 +1,400 @@
+/* --- Специфические стили для OzCoFinance --- */
+
+/* Hero: Баланс */
+.finance-hero {
+    padding: 60px 0;
+    background-color: var(--color-background);
+    border-bottom: var(--border-thickness) solid var(--color-border);
+}
+
+.balance-wrapper {
+    background-color: var(--color-main);
+    border: var(--border-thickness) solid var(--color-border);
+    padding: 40px;
+    border-radius: var(--border-radius);
+    box-shadow: 6px 6px 0px var(--color-border);
+    position: relative;
+}
+
+.label-mono {
+    font-family: var(--font-mono);
+    color: var(--color-dark);
+    opacity: 0.7;
+    margin-bottom: 10px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.balance-row {
+    display: flex;
+    align-items: baseline;
+    gap: 20px;
+    flex-wrap: wrap;
+    margin-bottom: 30px;
+}
+
+.big-balance {
+    font-size: 4rem;
+    font-family: var(--font-mono);
+    margin: 0;
+    line-height: 1;
+}
+
+.trend-badge {
+    background-color: #d1f7c4; /* Светло-зеленый */
+    color: #006400;
+    padding: 5px 10px;
+    border: 1px solid var(--color-border);
+    border-radius: 4px;
+    font-family: var(--font-mono);
+    font-weight: 700;
+    font-size: 0.9rem;
+    box-shadow: 2px 2px 0px var(--color-border);
+}
+
+/* Сетка дэшборда */
+.dashboard-stats {
+    padding: 50px 0;
+    background-color: #f0f0e6; /* Чуть темнее фон для контраста */
+}
+
+.grid-dashboard {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 30px;
+}
+
+.dash-card {
+    background-color: var(--color-main);
+    border: var(--border-thickness) solid var(--color-border);
+    padding: 30px;
+    border-radius: var(--border-radius);
+    box-shadow: 4px 4px 0px var(--color-border);
+}
+
+.dash-card h4 {
+    margin-bottom: 25px;
+    border-bottom: 2px solid var(--color-background);
+    padding-bottom: 10px;
+}
+
+/* Прогресс-бары (Имитация графиков) */
+.bar-group {
+    margin-bottom: 20px;
+}
+
+.bar-label {
+    display: flex;
+    justify-content: space-between;
+    font-family: var(--font-mono);
+    font-size: 0.9rem;
+    margin-bottom: 5px;
+}
+
+.progress-track {
+    width: 100%;
+    height: 12px;
+    background-color: var(--color-background);
+    border: 1px solid var(--color-border);
+    border-radius: 6px;
+    overflow: hidden;
+}
+
+.progress-fill {
+    height: 100%;
+    border-right: 1px solid var(--color-border);
+}
+
+.progress-fill.orange { background-color: var(--color-accent-orange); }
+.progress-fill.dark { background-color: var(--color-dark); }
+.progress-fill.grey { background-color: #999; }
+
+/* Список активности */
+.activity-list {
+    list-style: none;
+    padding: 0;
+}
+
+.activity-list li {
+    display: flex;
+    align-items: center;
+    padding: 15px 0;
+    border-bottom: 1px dashed #ccc;
+}
+
+.activity-list li:last-child {
+    border-bottom: none;
+}
+
+.act-icon {
+    width: 35px;
+    height: 35px;
+    background: var(--color-background);
+    border: 1px solid var(--color-border);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-right: 15px;
+    font-weight: 700;
+}
+
+.act-info {
+    flex-grow: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+.act-name {
+    font-weight: 700;
+    font-size: 0.95rem;
+}
+
+.act-date {
+    font-size: 0.75rem;
+    color: #666;
+    font-family: var(--font-mono);
+}
+
+.act-amount {
+    font-family: var(--font-mono);
+    font-weight: 700;
+}
+.act-amount.positive { color: #00aa00; }
+.act-amount.negative { color: #cc0000; }
+
+/* Таблица активов */
+.assets-list-section {
+    padding: 50px 0 100px;
+}
+
+.section-header-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 30px;
+}
+
+.section-header-row h3 {
+    margin: 0;
+    text-align: left;
+    left: 0;
+    transform: none;
+    border: none;
+}
+
+.filter-btns button {
+    background: none;
+    border: 1px solid var(--color-border);
+    padding: 5px 15px;
+    margin-left: 10px;
+    font-family: var(--font-mono);
+    cursor: pointer;
+    border-radius: 4px;
+}
+
+.filter-btns button.active, .filter-btns button:hover {
+    background-color: var(--color-dark);
+    color: var(--color-main);
+}
+
+.table-container {
+    overflow-x: auto;
+    background-color: var(--color-main);
+    border: var(--border-thickness) solid var(--color-border);
+    box-shadow: 4px 4px 0px var(--color-border);
+    border-radius: var(--border-radius);
+}
+
+.assets-table {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 600px;
+}
+
+.assets-table th {
+    text-align: left;
+    padding: 15px 20px;
+    background-color: var(--color-background);
+    border-bottom: var(--border-thickness) solid var(--color-border);
+    font-family: var(--font-mono);
+    font-size: 0.85rem;
+    text-transform: uppercase;
+}
+
+.assets-table td {
+    padding: 15px 20px;
+    border-bottom: 1px solid #eee;
+    vertical-align: middle;
+}
+
+.assets-table tr:last-child td {
+    border-bottom: none;
+}
+
+.asset-col {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.coin-icon {
+    width: 40px;
+    height: 40px;
+    background-color: #000;
+    color: #fff;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 700;
+}
+
+.coin-icon.oz {
+    background-color: var(--color-accent-orange);
+    color: #000;
+}
+
+.coin-name {
+    display: block;
+    font-weight: 700;
+}
+
+.coin-ticker {
+    font-size: 0.8rem;
+    font-family: var(--font-mono);
+    color: #666;
+}
+
+.mono {
+    font-family: var(--font-mono);
+}
+
+.bold {
+    font-weight: 700;
+}
+
+.btn-small {
+    padding: 5px 10px;
+    border: 1px solid var(--color-border);
+    color: var(--color-dark);
+    font-size: 0.8rem;
+    border-radius: 4px;
+    font-family: var(--font-mono);
+    background: #fff;
+    box-shadow: 2px 2px 0px var(--color-border);
+}
+
+.btn-small:hover {
+    transform: translate(1px, 1px);
+    box-shadow: 1px 1px 0px var(--color-border);
+}
+
+/* Адаптив для дэшборда */
+@media (max-width: 768px) {
+    .grid-dashboard {
+        grid-template-columns: 1fr;
+    }
+    
+    .big-balance {
+        font-size: 2.5rem;
+    }
+    
+    .balance-row {
+        gap: 10px;
+    }
+    
+    .section-header-row {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 15px;
+    }
+    
+    .filter-btns button {
+        margin-left: 0;
+        margin-right: 10px;
+    }
+}
+/* --- Новые стили для переключения и Food Tracker --- */
+
+/* Контейнер для переключателя */
+.tracker-switcher {
+    padding: 30px 0 10px;
+    display: flex;
+    gap: 15px;
+    align-items: center;
+}
+
+.tracker-switcher .btn {
+    opacity: 0.6;
+    transition: opacity 0.3s;
+}
+
+.tracker-switcher .btn.active {
+    opacity: 1;
+    box-shadow: 4px 4px 0px var(--color-border);
+}
+
+/* Скрытие/Показ контента */
+.tracker-content {
+    display: none;
+    padding-top: 30px; /* Дополнительный отступ после свитчера */
+}
+
+.tracker-content.active {
+    display: block;
+}
+
+/* Секция Food Tracker */
+.food-tracker-section .container {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 30px;
+}
+
+/* Область ввода данных */
+.food-input-area {
+    padding: 30px;
+}
+
+.input-group {
+    margin-bottom: 20px;
+}
+
+.input-group label {
+    display: block;
+    font-weight: 700;
+    margin-bottom: 5px;
+    font-family: var(--font-mono);
+}
+
+.input-group input[type="text"],
+.input-group input[type="number"] {
+    width: 100%;
+    padding: 10px;
+    font-size: 1rem;
+    border: var(--border-thickness) solid var(--color-border);
+    border-radius: 4px;
+    background-color: var(--color-background);
+    font-family: var(--font-mono);
+}
+
+/* Область вывода данных */
+.food-output-area {
+    padding: 30px;
+    margin-top: 30px;
+}
+
+.food-entries-table td {
+    font-family: var(--font-mono);
+}
+
+/* Адаптив для Food Tracker */
+@media (min-width: 900px) {
+    .food-tracker-section .container {
+        grid-template-columns: 1fr 2fr;
+    }
+    .food-output-area {
+        margin-top: 0;
+    }
+}

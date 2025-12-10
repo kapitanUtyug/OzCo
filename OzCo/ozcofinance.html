@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>OzCoFinance</title>
+    <link rel="stylesheet" href="ozco.css"> 
+    <link rel="stylesheet" href="ozcofinance.css"> <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700;900&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <h1 class="logo">OzCo <span style="font-weight: 400; font-size: 0.8em; font-family: 'Space Mono', monospace;">//Finance Alpha</span></h1>
+            <nav class="nav">
+                <a href="ozco.html">Back to Ecosystem</a>
+                <a href="#" class="active">Dashboard</a>
+                <a href="#">Wallet</a>
+                <a href="#">Analytics</a>
+                <a href="#" class="btn btn-connect">Buy OzCoin</a>
+            </nav>
+            <button class="menu-toggle">☰</button>
+        </div>
+    </header>
+
+    <main>
+        <div class="container">
+            <div class="tracker-switcher">
+                <button id="show-finance" class="btn btn-primary active">Investment Dashboard</button>
+                <button id="show-food" class="btn btn-secondary">Financial Tracker</button>
+            </div>
+        </div>
+
+        <div id="finance-tracker" class="tracker-content active">
+            <section class="finance-hero">
+                <div class="container">
+                    <div class="balance-wrapper">
+                        <p class="label-mono">// Total Net Worth</p>
+                        <div class="balance-row">
+                            <h2 class="big-balance">$142,069.42</h2>
+                            <div class="trend-badge positive">
+                                ▲ 4.20% (24h)
+                            </div>
+                        </div>
+                        <div class="action-buttons">
+                            <button class="btn btn-primary">+ Add Asset</button>
+                            <button class="btn btn-secondary">Send / Receive</button>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="dashboard-stats">
+                <div class="container">
+                    <div class="grid-dashboard">
+                        <div class="dash-card">
+                            <h4>Asset Allocation</h4>
+                            <div class="chart-bars">
+                                <div class="bar-group">
+                                    <div class="bar-label"><span>Crypto</span> <span>60%</span></div>
+                                    <div class="progress-track"><div class="progress-fill orange" style="width: 60%;"></div></div>
+                                </div>
+                                <div class="bar-group">
+                                    <div class="bar-label"><span>Stocks</span> <span>25%</span></div>
+                                    <div class="progress-track"><div class="progress-fill dark" style="width: 25%;"></div></div>
+                                </div>
+                                <div class="bar-group">
+                                    <div class="bar-label"><span>Cash</span> <span>15%</span></div>
+                                    <div class="progress-track"><div class="progress-fill grey" style="width: 15%;"></div></div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="dash-card">
+                            <h4>Recent Activity</h4>
+                            <ul class="activity-list">
+                                <li>
+                                    <span class="act-icon">↓</span>
+                                    <div class="act-info">
+                                        <span class="act-name">Received USDT</span>
+                                        <span class="act-date">Today, 10:42 AM</span>
+                                    </div>
+                                    <span class="act-amount positive">+$500.00</span>
+                                </li>
+                                <li>
+                                    <span class="act-icon">↑</span>
+                                    <div class="act-info">
+                                        <span class="act-name">Buy SOL</span>
+                                        <span class="act-date">Yesterday</span>
+                                    </div>
+                                    <span class="act-amount negative">-$120.50</span>
+                                </li>
+                                <li>
+                                    <span class="act-icon">↻</span>
+                                    <div class="act-info">
+                                        <span class="act-name">Swap ETH -> OZC</span>
+                                        <span class="act-date">Dec 12</span>
+                                    </div>
+                                    <span class="act-amount">0.5 ETH</span>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="assets-list-section">
+                <div class="container">
+                    <div class="section-header-row">
+                        <h3>// Your Holdings</h3>
+                        <div class="filter-btns">
+                            <button class="filter-btn active">All</button>
+                            <button class="filter-btn">Crypto</button>
+                            <button class="filter-btn">DeFi</button>
+                        </div>
+                    </div>
+
+                    <div class="table-container">
+                        <table class="assets-table">
+                            <thead>
+                                <tr>
+                                    <th>Asset</th>
+                                    <th>Price</th>
+                                    <th>Balance</th>
+                                    <th>Value</th>
+                                    <th>Action</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td class="asset-col">
+                                        <div class="coin-icon">₿</div>
+                                        <div>
+                                            <span class="coin-name">Bitcoin</span>
+                                            <span class="coin-ticker">BTC</span>
+                                        </div>
+                                    </td>
+                                    <td class="mono">$98,120.00</td>
+                                    <td class="mono">0.45 BTC</td>
+                                    <td class="mono bold">$44,154.00</td>
+                                    <td><a href="#" class="btn-small">Trade</a></td>
+                                </tr>
+                                <tr>
+                                    <td class="asset-col">
+                                        <div class="coin-icon oz">O</div>
+                                        <div>
+                                            <span class="coin-name">OzCoin</span>
+                                            <span class="coin-ticker">OZC</span>
+                                        </div>
+                                    </td>
+                                    <td class="mono">$1.00</td>
+                                    <td class="mono">50,000 OZC</td>
+                                    <td class="mono bold">$50,000.00</td>
+                                    <td><a href="#" class="btn-small">Stake</a></td>
+                                </tr>
+                                <tr>
+                                    <td class="asset-col">
+                                        <div class="coin-icon">S</div>
+                                        <div>
+                                            <span class="coin-name">Solana</span>
+                                            <span class="coin-ticker">SOL</span>
+                                        </div>
+                                    </td>
+                                    <td class="mono">$145.20</td>
+                                    <td class="mono">100 SOL</td>
+                                    <td class="mono bold">$14,520.00</td>
+                                    <td><a href="#" class="btn-small">Trade</a></td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </section>
+        </div> <div id="food-tracker" class="tracker-content">
+            <section class="food-tracker-section">
+                <div class="container">
+                    <div class="food-input-area dash-card">
+                        <h3>// Spend</h3>
+                        
+                        <form id="food-cost-form">
+                            <div class="input-group">
+                                <label for="cost-item">Name</label>
+                                <input type="text" id="cost-item" required placeholder="Хлеб, молоко, овощи...">
+                            </div>
+                            <div class="input-group">
+                                <label for="cost-amount">Spend Sum</label>
+                                <input type="number" id="cost-amount" required min="0.01" step="0.01" placeholder="50.00">
+                            </div>
+                            <button type="submit" class="btn btn-primary">
+                                Add
+                            </button>
+                        </form>
+                    </div>
+                    
+                    <div class="food-output-area dash-card">
+                        <h3>// Cost Journal</h3>
+                        <p class="label-mono">Total Sum: <span id="total-food-cost">0.00</span> $</p>
+                        
+                        <div class="table-container">
+                            <table class="assets-table food-entries-table"> <thead>
+                                    <tr>
+                                        <th>Name</th>
+                                        <th>Sum</th>
+                                        <th>Date</th>
+                                    </tr>
+                                </thead>
+                                <tbody id="food-entries-list">
+                                    </tbody>
+                            </table>
+                        </div>
+                        
+                        <button id="clear-food-data" class="btn btn-secondary" style="margin-top: 20px;">
+                            Clear
+                        </button>
+                    </div>
+                </div>
+            </section>
+        </div> </main> <script src="ozcofinance.js"></script> </body>
+</html>
